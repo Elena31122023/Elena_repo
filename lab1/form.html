@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <TITle>Форма обратной связи</TITle>
+    </head>
+    <body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo.png" alt="Логотип галереи" width="60">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="form.html">Форма обратной связи</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Оформление визита</h1>
+        <form action="#" method="get">
+            <p>
+                <label for="fio">ФИО:</label><br>
+                <input type="text" id="fio" name="fio" size="40"> 
+            </p>
+            <p>
+                <label for="phone">Телефон:</label><br>
+                <input type="text" id="phone" name="phone">
+            </p>
+            <p>
+                <label for="email">Электронная почта:</label><br>
+                <input type="text" id="email" name="email">
+            </p>
+            <p>Экспозиции к посещению:</p>
+            <input type="checkbox" id="e1" name="expo" value="ren">
+            <label for="e1">Шедевры эпохи возрождения</label><br>
+            <input type="checkbox" id="e2" name="expo" value="rus">
+            <label for="e2">Русская живопись XIX века</label><br>
+            <input type="checkbox" id="e3" name="expo" value="imp">
+            <label for="e3">Импрессионизм и постимпрессионизм</label>
+            <p>Вид экскурсии:</p>
+            <input type="radio" id="t1" name="tour" value="guide" checked>
+            <label for="t1">Экскурсовод</label><br>
+            <input type="radio" id="t2" name="tour" value="audio">
+            <label for="t2">Аудиогид</label><br>
+            <input type="radio" id="t3" name="tour" value="solo">
+            <label for="t3">Самостоятельный просмотр</label>
+            <p>
+                <label for="day">День посещения:</label><br>
+                <select name="day" id="day">
+                    <option value="Monday">Понедельник</option>
+                    <option value="Wendnesday">Среда</option>
+                    <option value="Friday">Пятница</option>
+                </select>
+            </p>
+            <p>
+                <label for="info">Дополнительная информация:</label><br>
+                <textarea name="info" id="info" rows="5" cols="40" wrap="soft"></textarea>
+            </p>
+            <p>
+                <input type="submit" value="Оформить визит">
+                <input type="reset" value="Очистить форму">
+            </p>
+        </form>
+    </main>
+    <footer>
+        <a href="https://miet.ru">
+            <img src="img/miet.png" alt="Логотип МИЭТ" width="80">
+        </a>
+        <nav>
+            <ul>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="form.html">Форма обратной связи</a></li>
+            </ul>
+        </nav>
+    </footer>
+    </body>
+</html>
